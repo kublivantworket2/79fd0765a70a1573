@@ -1,0 +1,9 @@
+Video URL:
+https://kublivantworket2.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket2/79fd0765a70a1573/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket2.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket2/79fd0765a70a1573/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs): https://user-images.lasyhost.tech/subtitles/e7c4bae02ac6d68b713a1064d37e33f8.ass
+  - eng (Dialogue): https://user-images.lasyhost.tech/subtitles/7de18a94f102d687f897e73b33be8a46.ass
